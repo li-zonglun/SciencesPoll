@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SciencesPoll — Student Polling on Sciences Po Campus du Havre</title>
+  <meta name="description" content="SciencesPoll is a student initiative on Sciences Po Campus du Havre aiming to help students understand data and statistical biases, while revealing campus preferences and opinions." />
+  <link rel="icon" type="image/png" href="logo-circle.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="hero__gradient">
+      <span></span><span></span><span></span>
+    </div>
+    <div class="hero__content container">
+      <div class="hero__badge reveal">
+        <span class="hero__badge-dot"></span>
+        Sciences Po Campus du Havre &middot; Spring 2026
+      </div>
+      <h1 class="heading-hero reveal">
+        Understanding data,<br /><span class="text-accent">revealing campus opinion.</span>
+      </h1>
+      <p class="hero__tagline reveal">
+        SciencesPoll is a student initiative on Sciences Po Campus du Havre aiming to help students understand data and statistical biases, while revealing campus preferences and opinions.
+      </p>
+      <div class="stats reveal">
+        <div class="stat">
+          <div class="stat__number" id="stat-polls">0</div>
+          <div class="stat__label">Polls conducted</div>
+        </div>
+        <div class="stat">
+          <div class="stat__number" id="stat-respondents">0</div>
+          <div class="stat__label">Total respondents</div>
+        </div>
+        <div class="stat">
+          <div class="stat__number" id="stat-margin">±3%</div>
+          <div class="stat__label">Avg. margin of error</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About & Methodology Summary -->
+  <section class="summary-section" id="about-summary">
+    <div class="container">
+      <div class="summary-grid reveal-stagger">
+        <div class="glass-card summary-card">
+          <div class="summary-card__icon summary-card__icon--about">🎓</div>
+          <h3 class="summary-card__title">Who We Are</h3>
+          <p class="summary-card__text">
+            A student-led team on Sciences Po Campus du Havre, dedicated to data literacy and transparent campus opinion research.
+          </p>
+          <a href="about.html" class="summary-card__link">Learn more about us →</a>
+        </div>
+        <div class="glass-card summary-card">
+          <div class="summary-card__icon summary-card__icon--method">📊</div>
+          <h3 class="summary-card__title">Our Methodology</h3>
+          <p class="summary-card__text">
+            Rigorous survey design, stratified sampling, and peer-reviewed analysis — every poll meets professional standards.
+          </p>
+          <a href="about.html#methodology" class="summary-card__link">See how we work →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Recent Polls -->
+  <section class="polls-section" id="polls">
+    <div class="container">
+      <div class="polls-section__header reveal">
+        <div>
+          <h2 class="heading-section">Recent Polls</h2>
+          <p class="subtitle">The latest results from SciencesPoll surveys. Click any poll for details.</p>
+        </div>
+      </div>
+      <div class="polls-grid reveal-stagger" id="polls-grid"></div>
+    </div>
+  </section>
+
+  <!-- Modal -->
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal" id="modal" role="dialog" aria-modal="true">
+      <button class="modal__close" id="modal-close" aria-label="Close">&times;</button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <!-- CTA Banner -->
+  <section class="cta-section" id="cta">
+    <div class="container">
+      <div class="cta-banner reveal">
+        <h2 class="cta-banner__title">Have a question?</h2>
+        <p class="cta-banner__text">
+          Whether you have a poll idea, want to collaborate, or just want to say hi — we'd love to hear from you.
+        </p>
+        <a href="contact.html" class="cta-button">Get in touch →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__links">
+        <a href="index.html">Polls</a>
+        <a href="about.html">About &amp; Methodology</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <p>&copy; 2026 SciencesPoll &middot; Sciences Po Campus du Havre</p>
+      <p class="footer__credit">Designed by Zonglun Li &middot; Built with the assistance of Claude AI</p>
+    </div>
+  </footer>
+
+  <script src="nav.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
